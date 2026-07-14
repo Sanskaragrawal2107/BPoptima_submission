@@ -1,7 +1,11 @@
 import { useState, useCallback } from 'react'
 import type { WorkflowState, ParsedRule, AuditEvent, DecisionResult, QueryFieldDef } from '../types/workflow'
 
-const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:8000'
+// Empty string → relative paths → Netlify _redirects proxies to VPS
+// Explicit URL → used directly (local dev or override)
+const API_BASE = (import.meta.env.VITE_API_URL !== undefined && import.meta.env.VITE_API_URL !== '')
+  ? import.meta.env.VITE_API_URL
+  : ''
 
 // ─── Try to reach the backend; fall back to client-side simulation ─────────────
 
