@@ -31,7 +31,7 @@ export interface AuditEvent {
 }
 
 export interface DecisionResult {
-  verdict: 'Approved' | 'Declined' | 'Manual Review'
+  verdict: string
   triggeredRule: string
   ruleCondition: string
   policyVersion: string

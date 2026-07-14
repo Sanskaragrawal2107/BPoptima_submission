@@ -79,7 +79,6 @@ function ParseProgress({ fileName }: { fileName: string }) {
 function ParserModeBanner({ mode, policyName, notes }: { mode: WorkflowState['parserMode']; policyName: string; notes: string | null }) {
   const isLLM = mode === 'llm'
   const isRegex = mode === 'regex_fallback'
-  const isClient = mode === 'client_fallback'
 
   return (
     <div className={`parser-banner parser-banner--${isLLM ? 'llm' : 'fallback'}`}>

@@ -402,9 +402,8 @@ export function useWorkflow() {
     setState(s => ({ ...s, stage: 'activating', approvedBy: reviewerName }))
     await delay(300)
 
-    let activated = false
     if (sessionId) {
-      const res = await tryAPI(async () => {
+      await tryAPI(async () => {
         const r = await fetch(`${API_BASE}/api/approve`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -413,7 +412,6 @@ export function useWorkflow() {
         if (!r.ok) throw new Error(await r.text())
         return r.json()
       })
-      if (res.ok) activated = true
     }
 
     await delay(500)
@@ -473,8 +471,9 @@ export function useWorkflow() {
       result = { verdict, triggeredRule, ruleCondition, policyVersion: activatedVersion || 'v1.0', confidence: 100, reasoning, traceId: `TRC-${Date.now()}` }
     }
 
-    log(makeEvent('decision', `Decision issued: ${result.verdict}`, 'System', `Governed by ${result.policyVersion} / ${result.triggeredRule}`))
-    setState(s => ({ ...s, stage: 'decision_ready', decision: result }))
+    const activeResult = result as DecisionResult
+    log(makeEvent('decision', `Decision issued: ${activeResult.verdict}`, 'System', `Governed by ${activeResult.policyVersion} / ${activeResult.triggeredRule}`))
+    setState(s => ({ ...s, stage: 'decision_ready', decision: activeResult }))
   }, [log, state])
 
   const reset = useCallback(() => { setState(INITIAL) }, [])

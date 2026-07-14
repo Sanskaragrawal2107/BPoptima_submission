@@ -43,3 +43,6 @@ scratch_custom_policy.txt
 *.sln
 *.sw?
 Thumbs.db
+
+# Local Netlify folder
+.netlify
