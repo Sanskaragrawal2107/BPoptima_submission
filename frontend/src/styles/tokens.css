@@ -1,0 +1,100 @@
+/* BPOptima Design System — Token Definitions */
+
+:root {
+  /* Background */
+  --bg: #f7f6f2;
+  --surface: #f9f8f5;
+  --surface-alt: #f1efe9;
+  --surface-dark: #edeae3;
+
+  /* Text */
+  --text-primary: #26231d;
+  --text-muted: #6f6c66;
+  --text-faint: #9e9a94;
+  --text-inverse: #f9f8f5;
+
+  /* Borders */
+  --border: #d7d2ca;
+  --border-subtle: #e8e4dd;
+  --border-strong: #b8b2a8;
+
+  /* Accent — Deep Teal */
+  --accent: #0f5f63;
+  --accent-hover: #0a4f52;
+  --accent-light: #e8f4f4;
+  --accent-muted: #d0eaeb;
+
+  /* Status */
+  --success: #4d6b43;
+  --success-bg: #edf3eb;
+  --success-border: #c5d9c0;
+
+  --warning: #9a6532;
+  --warning-bg: #fdf4ea;
+  --warning-border: #e8c99a;
+
+  --error: #8a3e46;
+  --error-bg: #faeef0;
+  --error-border: #d9b0b6;
+
+  --trace: #5e7280;
+  --trace-bg: #eef2f4;
+  --trace-border: #c4d0d8;
+
+  /* Neutral status */
+  --draft-color: #6f6c66;
+  --draft-bg: #f1efe9;
+
+  /* Typography Scale */
+  --text-xs: 11px;
+  --text-sm: 13px;
+  --text-base: 15px;
+  --text-md: 16px;
+  --text-lg: 18px;
+  --text-xl: 22px;
+  --text-2xl: 28px;
+  --text-3xl: 36px;
+  --text-4xl: 48px;
+  --text-5xl: 60px;
+
+  /* Font Weight */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* Border Radius */
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-xl: 14px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(38, 35, 29, 0.04);
+  --shadow-sm: 0 1px 4px rgba(38, 35, 29, 0.06), 0 1px 2px rgba(38, 35, 29, 0.04);
+  --shadow-md: 0 4px 12px rgba(38, 35, 29, 0.07), 0 1px 3px rgba(38, 35, 29, 0.05);
+  --shadow-lg: 0 8px 24px rgba(38, 35, 29, 0.09), 0 2px 6px rgba(38, 35, 29, 0.05);
+
+  /* Transitions */
+  --transition-fast: 120ms ease;
+  --transition-base: 200ms ease;
+  --transition-slow: 350ms ease;
+
+  /* Layout */
+  --max-width: 1200px;
+  --nav-height: 60px;
+}

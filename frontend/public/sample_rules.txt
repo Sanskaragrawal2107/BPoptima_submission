@@ -1,0 +1,33 @@
+Credit Approval Policy — BPOptima Sample Ruleset
+Version: 2.3 | Effective Date: 2026-07-01 | Jurisdiction: US Commercial Lending
+
+SECTION 1 — SMALL LOAN AUTO-APPROVAL
+Any loan application requesting an amount strictly below five thousand US dollars,
+where the applicant's credit score is at or above six hundred and eighty,
+shall be automatically approved without further review.
+
+SECTION 2 — STANDARD MID-TIER APPROVAL
+Applications for amounts between five thousand and fifty thousand US dollars (inclusive)
+where the applicant holds a credit score of seven hundred and twenty or higher
+shall be approved under standard lending terms with no escalation required.
+
+SECTION 3 — MID-TIER MANUAL REVIEW BAND
+Applications for amounts between five thousand and fifty thousand US dollars
+where the applicant's credit score falls in the range of six hundred and fifty
+to seven hundred and nineteen (inclusive) must be routed to a manual underwriting
+review before any approval decision is issued.
+
+SECTION 4 — HIGH-VALUE SENIOR ESCALATION
+All loan applications with a requested amount exceeding fifty thousand US dollars
+must be escalated directly to a senior underwriter for individual assessment.
+No automated approval shall be issued for such applications regardless of credit score.
+
+SECTION 5 — DELINQUENCY HARD DECLINE
+Applicants who have incurred two or more payment delinquencies within the past
+twenty-four calendar months shall be declined for any loan amount and any credit score.
+This rule takes precedence over all other approval rules.
+
+SECTION 6 — EMPLOYMENT VERIFICATION REQUIREMENT
+For all applications where the requested loan amount exceeds ten thousand US dollars,
+employment verification documentation must be collected and confirmed before
+the application proceeds to any approval or escalation decision.

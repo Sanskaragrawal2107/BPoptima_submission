@@ -1,0 +1,45 @@
+# Logs and environment files
+*.log
+.env
+*.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Node / JS
+node_modules/
+dist/
+dist-ssr/
+jspm_packages/
+.npm
+.eslintcache
+.stylelintcache
+
+# Agent/AI directories and logs
+.agents/
+.claude/
+skills-lock.json
+
+# Scratch files
+scratch_custom_policy.txt
+
+# Editor/System directories
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+Thumbs.db
