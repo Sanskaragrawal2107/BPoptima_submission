@@ -1,7 +1,7 @@
 import { useState, useCallback } from 'react'
 import type { WorkflowState, ParsedRule, AuditEvent, DecisionResult, QueryFieldDef } from '../types/workflow'
 
-const API_BASE = 'http://localhost:8000'
+const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:8000'
 
 // ─── Try to reach the backend; fall back to client-side simulation ─────────────
 
